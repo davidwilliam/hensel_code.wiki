@@ -1,4 +1,4 @@
-Note: This document can be hard to read in dark mode. If that is the case, you can read the file as a PDF: [Mathematical_Background.pdf](https://github.com/davidwilliam/hensel_code/files/8183570/Mathematical_Background.pdf)
+Note: This document can be hard to read in dark mode. If that is the case, you can read the file as a PDF: [Mathematical_Background.pdf](https://github.com/davidwilliam/hensel_code/files/8183605/Mathematical_Background.pdf)
 
 The theory of Hensel codes is derived from the theory of p-adic numbers proposed by Kurt Hensel in 1908. Studying Hensel codes in isolation was a proposition that gained traction due to the work of Edayathumangalam Krishnamurthy, T. Mahadeva Rao, K. Subramanian, and E. Alparslan, among others. They concluded that the finite-segment p-adic arithmetic, that is, the part of the theory of p-adic numbers that only deals with finite p-adic expansions, was an efficient solution for error-free computation, which is the term they used to refer to the type of computation that is free from rounding errors (no rounding error is introduced at the time that operations are performed).
 
