@@ -1,12 +1,14 @@
+Note: This document can be hard to read in dark mode. If that is the case, you can read the file as a PDF: [Mathematical_Background.pdf](https://github.com/davidwilliam/hensel_code/files/8183570/Mathematical_Background.pdf)
+
 The theory of Hensel codes is derived from the theory of p-adic numbers proposed by Kurt Hensel in 1908. Studying Hensel codes in isolation was a proposition that gained traction due to the work of Edayathumangalam Krishnamurthy, T. Mahadeva Rao, K. Subramanian, and E. Alparslan, among others. They concluded that the finite-segment p-adic arithmetic, that is, the part of the theory of p-adic numbers that only deals with finite p-adic expansions, was an efficient solution for error-free computation, which is the term they used to refer to the type of computation that is free from rounding errors (no rounding error is introduced at the time that operations are performed).
 
-Simply put, the theory of Hensel codes is composed of a set of techniques that aims to replace rational arithmetic by equivalent computations over a finite set of positive integers with the goal of eliminating rounding errors at the time of computation. This can be accomplished in multiple ways. 
+Simply put, the theory of Hensel codes is composed of a set of techniques that aims to replace rational arithmetic with equivalent computations over a finite set of positive integers with the goal of eliminating rounding errors at the time of computation. This can be accomplished in multiple ways. 
 
-Efficient solutions for computing the inverse mapping (from integers back to rational numbers) were possible due fundamental contributions to this field such as those by Robert Todd Gregory in the late 1970s, early 1980s. Gregory studied the boundaries for correctly and uniquely mapping rational number to integers and back, followed by efficient algebraic algorithms such as the one proposed by Alfonso Miola in 1984.
+Efficient solutions for computing the inverse mapping (from integers back to rational numbers) were possible due to fundamental contributions to this field such as those by Robert Todd Gregory in the late 1970s, early 1980s. Gregory studied the boundaries for correctly and uniquely mapping rational numbers to integers and back, followed by efficient algebraic algorithms such as the one proposed by Alfonso Miola in 1984.
 
 ## Farey Fractions
 
-In ordr to correctly map rationals to integers and back, we need to consider a particular subset of the rational numbers referred to as the set of order-N Farey fractions:
+In order to correctly map rationals to integers and back, we need to consider a particular subset of the rational numbers referred to as the set of order-N Farey fractions:
 
 ![\Large](https://quicklatex.com/cache3/5b/ql_04bb238b71dc411c28bb0cbf08d8235b_l3.png)
 
